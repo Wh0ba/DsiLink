@@ -1,0 +1,44 @@
+cc -DHOST_TEST -Wno-deprecated-declarations -Wall -Wextra -Wno-unused-parameter -fsanitize=undefined tests/native.c dsi/source/probe.c -Wl,--wrap=statvfs -lcrypto -o tests/native
+python3 tests/check.py
+test_bad_digest (__main__.Wire.test_bad_digest) ... ok
+test_bad_pattern (__main__.Wire.test_bad_pattern) ... ok
+test_cancel (__main__.Wire.test_cancel) ... ok
+test_duplicate (__main__.Wire.test_duplicate) ... ok
+test_interruption (__main__.Wire.test_interruption) ... ok
+test_low_space (__main__.Wire.test_low_space) ... ok
+test_malformed (__main__.Wire.test_malformed) ... ok
+test_roundtrip (__main__.Wire.test_roundtrip) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.327s
+
+OK
+8,192 / 24,576 bytes
+16,384 / 24,576 bytes
+24,576 / 24,576 bytes
+Verified sd:/DSiLink/00000001.bin  SHA-256 0b0dc76edcab4939c5e942e63d0eeeb2ac0a874561bfa945ed054cc4eb14b146
+8,192 / 24,576 bytes
+16,384 / 24,576 bytes
+24,576 / 24,576 bytes
+Verified sd:/DSiLink/00000001.bin  SHA-256 0b0dc76edcab4939c5e942e63d0eeeb2ac0a874561bfa945ed054cc4eb14b146
+python3 -m unittest discover -s tests -v
+test_bad_hash_and_space (test_model.Model.test_bad_hash_and_space) ... ok
+test_conflicts_restore (test_model.Model.test_conflicts_restore) ... ok
+test_names (test_model.Model.test_names) ... ok
+test_resume_reopen (test_model.Model.test_resume_reopen) ... ok
+test_revoke_cancel (test_model.Model.test_revoke_cancel) ... ok
+test_zero_unicode_and_search (test_model.Model.test_zero_unicode_and_search) ... ok
+test_approved (test_tls.Pairing.test_approved) ... ok
+test_revoked (test_tls.Pairing.test_revoked) ... ok
+test_wrong_identity (test_tls.Pairing.test_wrong_identity) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.167s
+
+OK
+40291
+0
+8192
+16384
+24576
+a4fc706a.bin

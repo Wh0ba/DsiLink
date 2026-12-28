@@ -1,0 +1,106 @@
+{
+  "baseline_source_archive_sha256": "44e19e1606527f3ab64acc94cff8db1c050fd73d1f14f7933c8d395b913317ce",
+  "baseline_source_archive_commit": "d6877f3b3139b5eca27a9bbccf6489a09b80a436",
+  "baseline_nds_sha256": "8db38497266b51e0a4f05949e19b433d4344677cd487c11e40b18565180e062f",
+  "baseline_desktop_sha256": "b9119754bb995c76b10c02f3088887cd90d243ba7d27f60d1b348118a907d65a",
+  "packages": [
+    {
+      "name": "blocksds-docs",
+      "version": "2.1.0-1",
+      "filename": "blocksds-docs-2.1.0-1-any.pkg.tar.xz",
+      "sha256": "69b1a6bbadb9cb3a05f4369d5bcf27059e8c6f28bb26dcafca1bd97a1f08e677",
+      "repository": "blocksds"
+    },
+    {
+      "name": "blocksds-mbedtls",
+      "version": "3.6.4-2",
+      "filename": "blocksds-mbedtls-3.6.4-2-any.pkg.tar.xz",
+      "sha256": "ee79711c790aa3a4020885a0e6cbca47ea2e32ab9ed4c2651e1e805d83426043",
+      "repository": "blocksds"
+    },
+    {
+      "name": "blocksds-toolchain",
+      "version": "2.1.0-1",
+      "filename": "blocksds-toolchain-2.1.0-1-x86_64.pkg.tar.xz",
+      "sha256": "717fc3598c5a0db1e693d0f9a75b0f882077bde54196fc3945f3724617b230d4",
+      "repository": "blocksds"
+    },
+    {
+      "name": "runtime-gcc-libs",
+      "version": "0.3.25-1",
+      "filename": "runtime-gcc-libs-0.3.25-1-x86_64.pkg.tar.xz",
+      "sha256": "d39187d5e29ad1eeae1efef7658dbb38794548b5cca248de4b02892770e07fdd",
+      "repository": "wonderful"
+    },
+    {
+      "name": "runtime-musl",
+      "version": "1.2.6-2",
+      "filename": "runtime-musl-1.2.6-2-x86_64.pkg.tar.xz",
+      "sha256": "596f85fffa86e4e4a37f0d1b48055ea08337ca4def6bb7231d0dde0b81f950e1",
+      "repository": "wonderful"
+    },
+    {
+      "name": "runtime-zlib",
+      "version": "1.3.2-1",
+      "filename": "runtime-zlib-1.3.2-1-x86_64.pkg.tar.xz",
+      "sha256": "40abdd299da2249cb356c8a7bf15ffdb8fdda95e4a67aa8e0f5f982a381d6282",
+      "repository": "wonderful"
+    },
+    {
+      "name": "runtime-zstd",
+      "version": "1.5.7-1",
+      "filename": "runtime-zstd-1.5.7-1-x86_64.pkg.tar.xz",
+      "sha256": "ef93cdacf6c921375786f81286b55682c7468b3eb9c86c860576fb2d727afa7c",
+      "repository": "wonderful"
+    },
+    {
+      "name": "toolchain-gcc-arm-none-eabi-binutils",
+      "version": "2.47-1",
+      "filename": "toolchain-gcc-arm-none-eabi-binutils-2.47-1-x86_64.pkg.tar.xz",
+      "sha256": "f62bfeb8b08ee999e511b44aa57cb3bfa5fff2bd6c7da3b758df00540888163e",
+      "repository": "wonderful"
+    },
+    {
+      "name": "toolchain-gcc-arm-none-eabi-gcc",
+      "version": "1:16.2.0.r229124.be93d9d35bf-1",
+      "filename": "toolchain-gcc-arm-none-eabi-gcc-1:16.2.0.r229124.be93d9d35bf-1-x86_64.pkg.tar.xz",
+      "sha256": "e3037dd1b0bee5c3433bda48de73fcdb94e87fbf86ec442c52376c96ac4c0bfa",
+      "repository": "wonderful"
+    },
+    {
+      "name": "toolchain-gcc-arm-none-eabi-gcc-libs",
+      "version": "1:16.2.0.r229124.be93d9d35bf-1",
+      "filename": "toolchain-gcc-arm-none-eabi-gcc-libs-1:16.2.0.r229124.be93d9d35bf-1-x86_64.pkg.tar.xz",
+      "sha256": "1fcf1df9af21ef82161716f77419c86dce6ca0e1992efad26686e6708cff7a12",
+      "repository": "wonderful"
+    },
+    {
+      "name": "toolchain-gcc-arm-none-eabi-libstdcxx-picolibc",
+      "version": "16.2.0.r229124.be93d9d35bf-1",
+      "filename": "toolchain-gcc-arm-none-eabi-libstdcxx-picolibc-16.2.0.r229124.be93d9d35bf-1-any.pkg.tar.xz",
+      "sha256": "fc9a01673f955b3ea8feadb030972a911e582cd9277d1fa433a20a31fad2fb7b",
+      "repository": "wonderful"
+    },
+    {
+      "name": "toolchain-gcc-arm-none-eabi-picolibc-generic",
+      "version": "1.8.13.r26368.d3a1cbb95-1",
+      "filename": "toolchain-gcc-arm-none-eabi-picolibc-generic-1.8.13.r26368.d3a1cbb95-1-any.pkg.tar.xz",
+      "sha256": "9a69e125615ff22460a7fb651ad9ec27573ea680f0cc45624a526124ea61e491",
+      "repository": "wonderful"
+    }
+  ],
+  "android": {
+    "gradle": "8.13",
+    "gradle_sha256": "20f1b1176237254a6fc204d8434196fa11a4cfb387567519c61556e8710aed78",
+    "android_gradle_plugin": "8.13.2",
+    "kotlin": "2.2.21",
+    "compileSdk": 36,
+    "targetSdk": 37,
+    "platform_revision": 2,
+    "platform_archive_sha1": "2c1a80dd4d9f7d0e6dd336ec603d9b5c55a6f576",
+    "build_tools": "35.0.0",
+    "build_tools_archive_sha1": "2cfaa0bbb2336e9ec18ed3ecea84fa2e2af607bc",
+    "jdk": "Eclipse Temurin 21.0.13.1+2",
+    "jdk_archive_sha256": "bb8a93f9ae6e7a693b2b721e85dbeff26ae1a77447985a8d7afcdd9c7cf6222e"
+  }
+}

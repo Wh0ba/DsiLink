@@ -1,0 +1,29 @@
+DSi Link M2 diagnostic APK build
+2026-12-28
+
+Temurin JDK 21.0.13.1+2, Linux x64
+SHA-256 of official JDK archive: bb8a93f9ae6e7a693b2b721e85dbeff26ae1a77447985a8d7afcdd9c7cf6222e (matched Adoptium API package checksum).
+Gradle 8.13, Gradle plugin 8.13.2, Kotlin 2.2.21
+Android SDK platform 36 rev2 and build-tools 35.0.0
+
+Scratch build: standard HTTPS repository resolution via Java failed in this
+network environment. A temporary loopback-only Maven cache fetched artifacts
+over verified HTTPS from official Google Maven and Maven Central origins.
+Gradle was pointed at the loopback cache through a temporary settings file
+and built with --no-daemon --max-workers 24 assembleDebug. The supplied
+repository settings.gradle was unchanged; the temporary file was removed.
+Normal installation uses make apk against the pinned official repositories.
+No Gradle signing identity/private key is included.
+
+Final build log:
+BUILD SUCCESSFUL in 1m 32s
+37 actionable tasks: 37 executed
+
+APK Signature Scheme v2 verified, one local RSA 2048-bit debug certificate;
+zipalign -c -P 16 4 passed. See m2-apk-check.txt for full signing evidence.
+Kotlin/C interoperability independently passed using compiler-embeddable
+Kotlin 2.2.21 to compile Android Probe.kt and tests/KotlinHost.kt. The
+test verifies local synthetic file pattern, C roundtrip, and exact readback
+progress sequence 0,8192,16384,24576,32768,40960,49152.
+
+No Android device or emulator UI/install test was performed.

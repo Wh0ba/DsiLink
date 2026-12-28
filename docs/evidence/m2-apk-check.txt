@@ -1,0 +1,30 @@
+M2 diagnostic snapshot: Gradle assembleDebug successful (37 executed tasks).
+JDK Temurin 21.0.13.1+2; AGP 8.13.2; Gradle 8.13; Kotlin 2.2.21; Android SDK platform 36 rev2; build-tools 35.0.0.
+Signed with a new local debug key, intended for testing only. Existing v0.1 APK with different debug signing certificate must be uninstalled before installation.
+No physical-device install/Android UI test performed.
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): false
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: C=US, O=Android, CN=Android Debug
+Signer #1 certificate SHA-256 digest: f3075c8cdaddfc15da676cf522c3f7ea5afd18d22c00b227e55d97ec037f7a84
+Signer #1 certificate SHA-1 digest: 3f414b5588db51ea2f679717c1d6909088afed9b
+Signer #1 certificate MD5 digest: da57be41bc3ef293ed6be59dec80ad81
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: d9d133478f67eda0b81205d94964dae89e1b25818615818dd3fca8442451e369
+Signer #1 public key SHA-1 digest: d38543150e66e09ac18c95f748e1abf8a932ad5d
+Signer #1 public key MD5 digest: 7b3ddb7ad4e8b9969dc07a600eb6e3f6
+package: name='link.dsi.experimental' versionCode='2' versionName='0.2-lab' platformBuildVersionName='16' platformBuildVersionCode='36' compileSdkVersion='36' compileSdkVersionCodename='16'
+sdkVersion:'26'
+targetSdkVersion:'37'
+uses-permission: name='android.permission.INTERNET'
+uses-permission: name='android.permission.ACCESS_LOCAL_NETWORK'
+uses-permission: name='link.dsi.experimental.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION'
+application-label:'DSi Link Lab'
+launchable-activity: name='link.dsi.MainActivity'  label='' icon=''
+2e9ad7a70d016046b5b5ebc30220a931d8b6f86a9898d0594c7bb42682bddd97  DSiLink-Android.apk

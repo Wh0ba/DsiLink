@@ -1,0 +1,12 @@
+Separate weak-RNG synthetic TLS ROM: ARM build/header validation only; no hardware run.
+0x12	Unit code                	0x02
+0x6C	Secure area CRC          	0x5640 (OK, multiboot)
+0x15C	Logo CRC                 	0xCF56 (OK)
+0x15E	Header CRC               	0x1651 (OK)
+Banner CRC 0:                   	0x56B3 (OK)
+Banner CRC 1:                   	0x0000
+Banner CRC 2:                   	0x0000
+Banner CRC 3:                   	0x0000
+8f914d234d6c06ba3ca6ab1342f7de1f9527dbf85248f04285223dc1d019e0b0  dsi_tls_lab/DSiLink-TLS-Lab.nds
+   text	   data	    bss	    dec	    hex	filename
+ 735292	    340	  31800	 767432	  bb5c8	dsi_tls_lab/build/DSiLink-TLS-Lab.elf

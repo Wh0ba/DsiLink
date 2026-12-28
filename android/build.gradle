@@ -1,0 +1,23 @@
+plugins {
+ id 'com.android.application' version '8.13.2'
+ id 'org.jetbrains.kotlin.android' version '2.2.21'
+ id 'org.jetbrains.kotlin.plugin.compose' version '2.2.21'
+}
+android {
+ namespace 'link.dsi'
+ compileSdk 36
+ defaultConfig {
+  applicationId 'link.dsi.experimental'
+  minSdk 26
+  targetSdk 37
+  versionCode 2
+  versionName '0.2-lab'
+ }
+ buildFeatures { compose true }
+ compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+}
+kotlin { jvmToolchain(21); compilerOptions { jvmTarget = org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_17 } }
+dependencies {
+ implementation 'androidx.activity:activity-compose:1.10.1'
+ implementation 'androidx.compose.material3:material3:1.3.2'
+}

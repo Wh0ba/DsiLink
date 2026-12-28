@@ -1,0 +1,5 @@
+Host local socket pair + temp file + SHA-256, no radio or TLS
+chunk_KiB,total_bytes,seconds,MiB_per_second,peak_traced_Python_bytes
+8,16777216,0.083151,192.42,28827
+16,16777216,0.058020,275.76,52451
+32,16777216,0.037956,421.54,101579

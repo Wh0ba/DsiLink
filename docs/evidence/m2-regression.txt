@@ -1,0 +1,103 @@
+cc -DHOST_TEST -Wno-deprecated-declarations -Wall -Wextra -Wno-unused-parameter -fsanitize=undefined tests/native.c dsi/source/probe.c -Wl,--wrap=statvfs -lcrypto -o tests/native
+python3 tests/check.py
+test_bad_digest (__main__.Wire.test_bad_digest) ... ok
+test_bad_pattern (__main__.Wire.test_bad_pattern) ... ok
+test_cancel (__main__.Wire.test_cancel) ... ok
+test_duplicate (__main__.Wire.test_duplicate) ... ok
+test_interruption (__main__.Wire.test_interruption) ... ok
+test_low_space (__main__.Wire.test_low_space) ... ok
+test_malformed (__main__.Wire.test_malformed) ... ok
+test_roundtrip (__main__.Wire.test_roundtrip) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.367s
+
+OK
+Upload 8,192 / 24,576 bytes
+Upload 16,384 / 24,576 bytes
+Upload 24,576 / 24,576 bytes
+Readback 8,192 / 24,576 bytes
+Readback 16,384 / 24,576 bytes
+Readback 24,576 / 24,576 bytes
+Verified sd:/DSiLink/00000001.bin  SHA-256 0b0dc76edcab4939c5e942e63d0eeeb2ac0a874561bfa945ed054cc4eb14b146
+Upload 8,192 / 24,576 bytes
+Upload 16,384 / 24,576 bytes
+Upload 24,576 / 24,576 bytes
+Readback 8,192 / 24,576 bytes
+Readback 16,384 / 24,576 bytes
+Readback 24,576 / 24,576 bytes
+Verified sd:/DSiLink/00000001.bin  SHA-256 0b0dc76edcab4939c5e942e63d0eeeb2ac0a874561bfa945ed054cc4eb14b146
+sh tests/test_staged_storage.sh
+PASS bounded ASCII name/FAT device names and size
+PASS empty/one-byte/multi-chunk SHA-256 readback
+PASS case-insensitive and symlink collision
+PASS single active transaction and commit gate
+PASS offset/oversize/empty chunk/truncated input
+PASS bad digest and unexpected trailing byte
+PASS low-space, write and flush failures
+PASS root revocation checked at each stage
+PASS late collision preserves existing file
+PASS cancel during verification
+PASS stale stage untouched
+PASS uncertain commit never acknowledged and stage retained
+PASS 20,000 deterministic malformed-name checks
+13 M2 storage groups passed (Linux prototype; no DSi/FAT evidence)
+cc -DHOST_TEST -std=c11 -Wno-deprecated-declarations -Wall -Wextra -Werror -fsanitize=undefined tests/secure_native.c tests/storage_posix.c dsi/source/staged_storage.c -lssl -lcrypto -o tests/secure_native
+python3 -m unittest discover -s tests -v
+test_absolute_deadline (test_lab_session.LabSession.test_absolute_deadline) ... ok
+test_c_probe_and_full_progress (test_lab_session.LabSession.test_c_probe_and_full_progress) ... ok
+test_stop_connected_stalled_peer (test_lab_session.LabSession.test_stop_connected_stalled_peer) ... ok
+test_stop_waiting (test_lab_session.LabSession.test_stop_waiting) ... ok
+test_bad_hash_and_space (test_model.Model.test_bad_hash_and_space) ... ok
+test_conflicts_restore (test_model.Model.test_conflicts_restore) ... ok
+test_names (test_model.Model.test_names) ... ok
+test_resume_reopen (test_model.Model.test_resume_reopen) ... ok
+test_revoke_cancel (test_model.Model.test_revoke_cancel) ... ok
+test_zero_unicode_and_search (test_model.Model.test_zero_unicode_and_search) ... ok
+test_authenticated_synthetic_roundtrip (test_secure_lab.SecureLab.test_authenticated_synthetic_roundtrip) ... ok
+test_corrupt_probe_rejected (test_secure_lab.SecureLab.test_corrupt_probe_rejected) ... ok
+test_duplicate_sequence_rejected (test_secure_lab.SecureLab.test_duplicate_sequence_rejected) ... ok
+test_missing_application_protocol (test_secure_lab.SecureLab.test_missing_application_protocol) ... ok
+test_old_session_replay_rejected (test_secure_lab.SecureLab.test_old_session_replay_rejected) ... ok
+test_oversize_rejected_before_read (test_secure_lab.SecureLab.test_oversize_rejected_before_read) ... ok
+test_pin_confirmation_wrong (test_secure_lab.SecureLab.test_pin_confirmation_wrong) ... ok
+test_plaintext_never_negotiated (test_secure_lab.SecureLab.test_plaintext_never_negotiated) ... ok
+test_revoked_peer (test_secure_lab.SecureLab.test_revoked_peer) ... ok
+test_tampered_pin_record (test_secure_lab.SecureLab.test_tampered_pin_record) ... ok
+test_truncated_frame_rejected (test_secure_lab.SecureLab.test_truncated_frame_rejected) ... ok
+test_unapproved_client_certificate (test_secure_lab.SecureLab.test_unapproved_client_certificate) ... ok
+test_unapproved_host_certificate (test_secure_lab.SecureLab.test_unapproved_host_certificate) ... ok
+test_bidirectional_native (test_secure_native.NativeProtected.test_bidirectional_native) ... ok
+test_interrupted_after_first_chunk (test_secure_native.NativeProtected.test_interrupted_after_first_chunk) ... ok
+test_oversized_header (test_secure_native.NativeProtected.test_oversized_header) ... ok
+test_untrusted_device (test_secure_native.NativeProtected.test_untrusted_device) ... ok
+test_untrusted_host (test_secure_native.NativeProtected.test_untrusted_host) ... ok
+test_wrong_digest (test_secure_native.NativeProtected.test_wrong_digest) ... ok
+test_wrong_session_challenge (test_secure_native.NativeProtected.test_wrong_session_challenge) ... ok
+test_approved (test_tls.Pairing.test_approved) ... ok
+test_revoked (test_tls.Pairing.test_revoked) ... ok
+test_wrong_identity (test_tls.Pairing.test_wrong_identity) ... ok
+test_device_only_export (test_tls_lan_lab.LanLab.test_device_only_export) ... ok
+test_one_shot_profile_refused_after_accept_timeout (test_tls_lan_lab.LanLab.test_one_shot_profile_refused_after_accept_timeout) ... ok
+test_refuses_existing_dirs_and_nested_paths (test_tls_lan_lab.LanLab.test_refuses_existing_dirs_and_nested_paths) ... ok
+test_refuses_listener_without_explicit_isolation (test_tls_lan_lab.LanLab.test_refuses_listener_without_explicit_isolation) ... ok
+test_reject_public_remote_before_tls (test_tls_lan_lab.LanLab.test_reject_public_remote_before_tls) ... ok
+test_requires_private_literal (test_tls_lan_lab.LanLab.test_requires_private_literal) ... ok
+test_wrong_host_certificate_rejected_before_listener (test_tls_lan_lab.LanLab.test_wrong_host_certificate_rejected_before_listener) ... ok
+test_wrong_peer_certificate_rejected_before_listener (test_tls_lan_lab.LanLab.test_wrong_peer_certificate_rejected_before_listener) ... ok
+test_headers (test_wire_fixtures.Golden.test_headers) ... ok
+
+----------------------------------------------------------------------
+Ran 42 tests in 1.414s
+
+OK
+python3 -c "import zipapp; zipapp.create_archive('desktop','DSiLink.pyz',main='dsilink:entry',compressed=True,filter=lambda p:p.suffix=='.py')"
+make -C dsi
+make[1]: Entering directory '[workspace]/DSiLink/dsi'
+make[1]: Nothing to be done for 'all'.
+make[1]: Leaving directory '[workspace]/DSiLink/dsi'
+make -C dsi_tls_lab
+make[1]: Entering directory '[workspace]/DSiLink/dsi_tls_lab'
+make[1]: Nothing to be done for 'all'.
+make[1]: Leaving directory '[workspace]/DSiLink/dsi_tls_lab'
+python3 -c "import zipapp; zipapp.create_archive('desktop','DSiLink-TLS-Lab.pyz',main='tls_lan_lab:main',compressed=True,filter=lambda p:p.suffix=='.py')"

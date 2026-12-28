@@ -1,0 +1,10 @@
+0x12	Unit code                	0x02
+0x6C	Secure area CRC          	0x5C90 (OK, multiboot)
+0x15C	Logo CRC                 	0xCF56 (OK)
+0x15E	Header CRC               	0xA349 (OK)
+Banner CRC 0:                   	0xB8F7 (OK)
+Banner CRC 1:                   	0x0000
+Banner CRC 2:                   	0x0000
+Banner CRC 3:                   	0x0000
+   text	   data	    bss	    dec	    hex	filename
+ 172476	    348	  20824	 193648	  2f470	dsi/build/DSiLink.elf

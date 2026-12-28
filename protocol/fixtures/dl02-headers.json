@@ -1,0 +1,44 @@
+{
+  "note": "Static public nonce for parser fixture only; real sessions use a fresh OS CSPRNG challenge. No real files.",
+  "alpn": "dsilink-lab-dl02",
+  "header_bytes": 44,
+  "frames": [
+    {
+      "op": 1,
+      "seq": 1,
+      "payload_bytes": 0,
+      "header_hex": "444c30320100000100000000000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f"
+    },
+    {
+      "op": 2,
+      "seq": 1,
+      "payload_bytes": 0,
+      "header_hex": "444c30320200000100000000000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f"
+    },
+    {
+      "op": 3,
+      "seq": 2,
+      "payload_bytes": 8192,
+      "header_hex": "444c30320300000200002000000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f"
+    },
+    {
+      "op": 4,
+      "seq": 2,
+      "payload_bytes": 8192,
+      "header_hex": "444c30320400000200002000000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f"
+    },
+    {
+      "op": 5,
+      "seq": 5,
+      "payload_bytes": 32,
+      "header_hex": "444c30320500000500000020000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f"
+    },
+    {
+      "op": 6,
+      "seq": 5,
+      "payload_bytes": 0,
+      "header_hex": "444c30320600000500000000000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f"
+    }
+  ],
+  "probe_sha256": "0b0dc76edcab4939c5e942e63d0eeeb2ac0a874561bfa945ed054cc4eb14b146"
+}
