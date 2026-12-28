@@ -46,37 +46,9 @@ An experimental two-way Wi-Fi test for a modded DSi, an Android phone or a PC. *
 5. Look for the verified result on both screens. The new file is sd:/DSiLink/xxxxxxxx.bin where the eight characters are a random hexadecimal ID. Each run creates a new file. Remove only known probes offline when finished. An interruption can leave a .tmp file or a verified .bin if the final reply was lost. No overwrite or automatic cleanup of earlier sessions occurs.
 
 ### Windows or Linux
-
-Install Python 3.11+ with Tk for the optional GUI. No pip packages are required. Replace the example address with the **host's** private IPv4 from ipconfig or ip addr. On Windows use py -3, on Linux use python3.
-
-```sh
-py -3 DSiLink.pyz --bind 192.168.1.2 --isolated-lan --gui
-python3 DSiLink.pyz --bind 192.168.1.2 --isolated-lan --port 4747
-```
-
-The GUI listens only after Start test session. Stop session interrupts waiting or an active transfer. Upload and verified readback are shown separately. The CLI starts immediately. Default binding is loopback for testing. Enter starts another GUI session, Esc closes the window. The last three GUI results are kept in memory. If Tk is unavailable omit --gui. The source entry point is desktop/dsilink.py.
-
-For a separate **local computer-only** TLS experiment (no LAN or actual DSi),
-install OpenSSL 3 CLI and run:
-
-```sh
-python3 DSiLink.pyz --secure-lab
-```
-
-The experiment uses disposable certificates and TLS 1.3; it verifies the
-generated data in a local connected socket pair, then deletes the ephemeral
-identities. It does not enable DSi user-file access or establish physical pairing.
-
-### Android
-
-Install the locally built v0.2-lab debug APK on a test device. Android may reject an update from an older APK signed by a different debug key; uninstall the old experimental package first only if needed (this removes its app-local data). Confirm package link.dsi.experimental. Select the appropriate private interface and tap Start test session. Allow local network access when prompted on Android 17. Keep the host screen open. Switching apps or rotating may cancel the bound service. The phone listens on TCP 4747. Verify local test file opens the native document picker and compares the selected stream to the pattern locally. It does not send it. English and Arabic UI strings, RTL support and light/dark themes are included.
-
-### If it fails
-
-- Need DSi mode or SD means to check launch mode, SD write protection and the folder name. Check space includes failure to query free clusters.
-- If Wi-Fi fails, check the saved profile, WPA2 compatibility and 2.4 GHz support, then restart the app. Do not weaken your normal network.
-- For a timeout, confirm the exact private interface, host port, station isolation and firewall. Limit any firewall rule to the test LAN. Hotspots may block inbound traffic. Try a standalone isolated router.
-- If access is denied on Android, check the local-network grant and choose the correct interface again. On a name collision use a fresh session. On a checksum failure, stop and inspect the test card offline.
+Use [LocalSend](https://github.com/localsend/localsend) to send and revcieve files between your computer and the DSiLink homebrew, make sure Secure connection is off
+### Android/iOS
+Use [LocalSend](https://github.com/localsend/localsend) to send and revcieve files between your Android/iOS device and the DSiLink homebrew, make sure Secure connection is off
 
 ## Build from source
 
