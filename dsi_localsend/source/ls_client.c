@@ -76,7 +76,7 @@ static int write_all(struct client *c,int fd,const void *data,size_t n,uint32_t 
 static int request_head(struct client *c,int fd,const char *path,const char *type,uint32_t size,uint32_t end){
     char header[768],ip[INET_ADDRSTRLEN];struct in_addr a={.s_addr=c->ip};
     if(!inet_ntop(AF_INET,&a,ip,sizeof ip))return -1;
-    int n=snprintf(header,sizeof header,"POST " PREFIX "%s HTTP/1.1\r\nHost: %s:%u\r\nContent-Type: %s\r\nContent-Length: %lu\r\nConnection: close\r\nUser-Agent: DSiLink/0.5.0\r\n\r\n",path,ip,c->port,type,(unsigned long)size);
+    int n=snprintf(header,sizeof header,"POST " PREFIX "%s HTTP/1.1\r\nHost: %s:%u\r\nContent-Type: %s\r\nContent-Length: %lu\r\nConnection: close\r\nUser-Agent: DSiLink/0.5.1\r\n\r\n",path,ip,c->port,type,(unsigned long)size);
     return n>0&&(size_t)n<sizeof header?write_all(c,fd,header,(size_t)n,end):-1;
 }
 /* bounded buffered response reader, 0=EOF, negative=network failure */

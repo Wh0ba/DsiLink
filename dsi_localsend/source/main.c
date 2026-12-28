@@ -932,12 +932,14 @@ static void boot_hero(const char *title,const char *subtitle){
     for(int i=0;i<5;i++)ls_ui_round(LS_UI_TOP,91+i*16,38,7,7,3,LS_UI_RGB(113,203,186));
     ls_ui_text_fit(LS_UI_TOP,18,80,220,title,LS_UI_TOP_TEXT,3);
     ls_ui_text_fit(LS_UI_TOP,20,112,216,subtitle,LS_UI_TOP_MUTED,1);
-    ls_ui_round(LS_UI_TOP,18,140,220,30,7,LS_UI_RGB(40,61,75));
-    ls_ui_text(LS_UI_TOP,29,151,"LocalSend  /  DSi Link 0.5.0",LS_UI_TOP_TEXT,1);
+    ls_ui_round(LS_UI_TOP,18,132,220,47,7,LS_UI_RGB(40,61,75));
+    ls_ui_text(LS_UI_TOP,29,142,"By Abdulwahab Fanar",LS_UI_TOP_TEXT,1);
+    ls_ui_text(LS_UI_TOP,207,142,"0.5.1",LS_UI_TOP_MUTED,1);
+    ls_ui_text(LS_UI_TOP,29,161,"github.com/Wh0ba/DSiLink",LS_UI_RGB(113,203,186),1);
     ls_ui_present(LS_UI_TOP);
 }
 static void boot_warning(void){
-    boot_hero("DSi Link","Send and receive on your local network");
+    boot_hero("DSi Link","Send and receive on your network");
     ls_ui_begin(LS_UI_BOTTOM,LS_UI_BG);
     ls_ui_text(LS_UI_BOTTOM,12,12,"Connect to LocalSend",LS_UI_TEXT,2);
     ls_ui_round(LS_UI_BOTTOM,12,35,232,86,7,LS_UI_PANEL);

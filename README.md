@@ -1,4 +1,6 @@
-# DSi Link · 0.5.0 LocalSend HTTP Lab
+# DSi Link · 0.5.1 LocalSend HTTP Lab
+
+By Abdulwahab Fanar. This build adds startup and launcher credits. Launch the NDS from SD with TWiLight Menu++. The title ID is a placeholder and SysNAND installation is untested.
 
 **Experimental bidirectional LocalSend v2 over explicitly opted-in HTTP.**
 The standalone ROM uses an original touch-first dual-screen graphical
